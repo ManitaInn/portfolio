@@ -2,7 +2,7 @@
 
 My personal portfolio site, built with plain HTML, CSS and JavaScript (no build step).
 
-**Live:** https://YOUR-USERNAME.github.io/
+**Live:** https://manitainn.github.io/portfolio/
 
 ## Run locally
 
