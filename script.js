@@ -17,10 +17,31 @@ if ('IntersectionObserver' in window) {
   grid.classList.add('is-visible');
 }
 
-// Projects: All / Team / Personal filter
-const filters = document.querySelectorAll('.filter');
-const projects = document.querySelectorAll('.project');
+// Projects: scroll row with arrows + All / Team / Personal filter
+const row = document.getElementById('project-row');
+const cards = row.querySelectorAll('.card');
+const arrows = document.querySelector('.arrows');
+const [prevBtn, nextBtn] = arrows.querySelectorAll('.arrow');
 
+function updateArrows() {
+  const max = row.scrollWidth - row.clientWidth;
+  arrows.hidden = max <= 1;                 // nothing to scroll: hide arrows
+  prevBtn.disabled = row.scrollLeft <= 1;
+  nextBtn.disabled = row.scrollLeft >= max - 1;
+}
+
+[prevBtn, nextBtn].forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const card = [...cards].find((c) => !c.hidden);
+    const step = card ? card.offsetWidth + 20 : row.clientWidth;
+    row.scrollBy({ left: step * Number(btn.dataset.dir) });
+  });
+});
+
+row.addEventListener('scroll', updateArrows, { passive: true });
+window.addEventListener('resize', updateArrows);
+
+const filters = document.querySelectorAll('.filter');
 filters.forEach((btn) => {
   btn.addEventListener('click', () => {
     const type = btn.dataset.filter;
@@ -29,8 +50,12 @@ filters.forEach((btn) => {
       b.classList.toggle('is-active', on);
       b.setAttribute('aria-pressed', String(on));
     });
-    projects.forEach((p) => {
-      p.hidden = type !== 'all' && p.dataset.type !== type;
+    cards.forEach((c) => {
+      c.hidden = type !== 'all' && c.dataset.type !== type;
     });
+    row.scrollLeft = 0;
+    updateArrows();
   });
 });
+
+updateArrows();
