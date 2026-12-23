@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TourPlan — Manita Inn</title>
+  <meta name="description" content="TourPlan case study: an AI trip planner that helps travelers discover lesser-known local businesses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo">Manita Inn</a>
+      <nav aria-label="Main" class="nav">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Work</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container case">
+
+    <!-- INTRO -->
+    <section class="case-hero">
+      <a href="../index.html#projects" class="back">← All projects</a>
+      <p class="eyebrow">Case study</p>
+      <h1>TourPlan</h1>
+      <p class="lead">An AI trip planner that helps travelers discover hidden-gem local businesses instead of the usual tourist spots.</p>
+      <!-- Uncomment and fill in when ready:
+      <div class="actions">
+        <a href="LIVE_DEMO_URL" class="btn">Live demo ↗</a>
+        <a href="REPO_URL" class="btn btn-ghost">Source ↗</a>
+      </div>
+      -->
+    </section>
+
+    <!-- QUICK FACTS -->
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Co-founder · Technical Lead (Full-Stack &amp; AI)</dd></div>
+      <div><dt>Timeline</dt><dd>Dec 2025 – Sep 2026</dd></div>
+      <div><dt>Context</dt><dd>MVP for the AI Ventures Accelerator (AIVA) 2026</dd></div>
+      <div><dt>Stack</dt><dd>React, Node.js, Express, Supabase, Gemini / Groq / OpenRouter</dd></div>
+    </dl>
+
+    <!-- To add a screenshot, replace the span with: <img src="../images/tourplan.png" alt="TourPlan trip planner"> -->
+    <div class="shot case-shot"><span class="shot-label">TourPlan</span></div>
+
+    <!-- STORY -->
+    <section class="case-section">
+      <h2>The problem</h2>
+      <p>Travelers tend to end up at the same well-known spots, while great local businesses stay hard to find, especially ones that only show up on TikTok or deep in Google Maps.</p>
+    </section>
+
+    <section class="case-section">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Local data:</strong> details on 130+ lesser-known businesses, collected from TikTok and Google Maps, cleaned and imported into Supabase.</li>
+        <li><strong>Trip request:</strong> the traveler describes their trip in the React app, which sends it to an Express REST API.</li>
+        <li><strong>AI planning:</strong> the API asks an LLM to build the plan, falling back between Gemini, Groq and OpenRouter so it still works if one provider fails.</li>
+        <li><strong>The plan:</strong> the traveler gets an itinerary that features hidden-gem local businesses.</li>
+      </ol>
+    </section>
+
+    <section class="case-section">
+      <h2>What I built</h2>
+      <ul class="highlights">
+        <li>The full-stack app: React frontend, Express REST API and Supabase database</li>
+        <li>The multi-LLM integration with fallback logic</li>
+        <li>Data collection and cleaning for 130+ local businesses</li>
+        <li>Deployment on Vercel and Render; UI mockups designed in Canva with the business team</li>
+      </ul>
+    </section>
+
+    <section class="case-section">
+      <h2>Results</h2>
+      <dl class="stats case-stats">
+        <div><dt>130+</dt><dd>local businesses in the dataset</dd></div>
+        <div><dt>3</dt><dd>LLM providers with automatic fallback</dd></div>
+        <div><dt>MVP</dt><dd>submitted to the AI Ventures Accelerator 2026</dd></div>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Manita Inn</span>
+      <a href="../index.html#projects">← Back to projects</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

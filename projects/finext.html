@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finext — Manita Inn</title>
+  <meta name="description" content="Finext case study: a financial health platform for retail SMEs with a live health score and an XGBoost distress-risk model.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo">Manita Inn</a>
+      <nav aria-label="Main" class="nav">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Work</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container case">
+
+    <!-- INTRO -->
+    <section class="case-hero">
+      <a href="../index.html#projects" class="back">← All projects</a>
+      <p class="eyebrow"><span class="accent">★ Featured</span> · Case study</p>
+      <h1>Finext</h1>
+      <p class="lead">A financial health platform for retail SMEs: bookkeeping, a live health score, and an ML model that flags financial-distress risk early.</p>
+      <!-- Uncomment and fill in when ready:
+      <div class="actions">
+        <a href="LIVE_DEMO_URL" class="btn">Live demo ↗</a>
+        <a href="REPO_URL" class="btn btn-ghost">Source ↗</a>
+      </div>
+      -->
+    </section>
+
+    <!-- QUICK FACTS -->
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Co-founder · Full-Stack &amp; ML Developer</dd></div>
+      <div><dt>Timeline</dt><dd>Aug – Nov 2026</dd></div>
+      <div><dt>Context</dt><dd>Final Year Project (Grade A) · APAC Hackathon</dd></div>
+      <div><dt>Stack</dt><dd>React, TypeScript, FastAPI, XGBoost, SHAP, PostgreSQL (Supabase)</dd></div>
+    </dl>
+
+    <!-- To add a screenshot, replace the span with: <img src="../images/finext.png" alt="Finext dashboard"> -->
+    <div class="shot case-shot"><span class="shot-label">Finext</span></div>
+
+    <!-- STORY -->
+    <section class="case-section">
+      <h2>The problem</h2>
+      <p>Many small retailers keep their books informally, so they can't easily tell whether the business is financially healthy, or spot trouble before it becomes serious.</p>
+    </section>
+
+    <section class="case-section">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Record transactions</strong> in a double-entry ledger.</li>
+        <li><strong>Statements generate automatically</strong>, and a month-end close locks completed months.</li>
+        <li><strong>A 0–100 Financial Health Score</strong> runs 14 checks across profit, liquidity, payment cycles, debt and sales trend, with a prioritized action list that updates live.</li>
+        <li><strong>An XGBoost model</strong> predicts 12-month financial-distress risk from 23 ratios, calibrated to Cambodia's 8.3% bad-loan rate, with SHAP explaining the key drivers.</li>
+      </ol>
+    </section>
+
+    <section class="case-section">
+      <h2>What I built</h2>
+      <ul class="highlights">
+        <li>The full-stack web version: ledger, statements, month-end close and the rule-based health score</li>
+        <li>The backend and AI for the hackathon's mobile version, including training and explaining the XGBoost model</li>
+        <li>[Add anything else you owned, e.g. database design, API, deployment]</li>
+      </ul>
+    </section>
+
+    <section class="case-section">
+      <h2>Results</h2>
+      <dl class="stats case-stats">
+        <div><dt>Top 12</dt><dd>of 162 teams from 14 Asia-Pacific economies, the only Cambodian team</dd></div>
+        <div><dt>0.93</dt><dd>ROC-AUC on 5,850 company accounts</dd></div>
+        <div><dt>91.5%</dt><dd>recall, vs. 44% for the Altman Z' baseline</dd></div>
+      </dl>
+      <p class="case-note">Competed in the in-person final of the 2026 Data, AI &amp; Policy APAC Hackathon: Financial Health Frontiers in Manila, Philippines.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Manita Inn</span>
+      <a href="../index.html#projects">← Back to projects</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
