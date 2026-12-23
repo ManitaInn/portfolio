@@ -67,10 +67,12 @@ h1 .accent, h2 .accent { background: var(--accent-grad); -webkit-background-clip
 
 /* Buttons */
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px; border: 1px solid var(--text); border-radius: 999px; background: var(--text); color: var(--bg); font-size: var(--fs-sm); font-weight: 500; transition: background .2s, border-color .2s, color .2s; }
-.btn:hover { background: #fff; border-color: #fff; color: var(--bg); }
-.btn-ghost { background: transparent; border-color: var(--line-2); color: var(--text); }
-.btn-ghost:hover { background: var(--surface-2); border-color: var(--line-2); color: var(--text); }
+/* Primary button: solid blue */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px; border: 1px solid var(--accent); border-radius: 999px; background: var(--accent); color: #04111F; font-size: var(--fs-sm); font-weight: 600; transition: background .2s, border-color .2s, color .2s; }
+.btn:hover { background: var(--accent-text); border-color: var(--accent-text); color: #04111F; }
+/* Secondary button: outline, blue tint on hover */
+.btn-ghost { background: transparent; border: 1px solid var(--line-2); color: var(--text); font-weight: 500; }
+.btn-ghost:hover { background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-text); }
 
 /* Pills: skills and tech stacks */
 .chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 8px; }   /* row gap, column gap */
@@ -99,9 +101,12 @@ h1 { font-size: var(--fs-display); font-weight: 600; line-height: var(--lh-tight
 
 /* ===== Sections ===== */
 .section { position: relative; padding: var(--section-y) 0; border-top: 1px solid var(--line); }
+/* Soft blue glow behind the contact section */
+#contact::before { content: ""; position: absolute; inset: 0 -20% -40% 30%; z-index: -1; pointer-events: none;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 12%, transparent), transparent); }
 .section-head { display: flex; flex-direction: column; gap: 12px; margin-bottom: clamp(36px, 5vw, 56px); }
 h2 { font-size: var(--fs-xl); font-weight: 600; line-height: var(--lh-tight); letter-spacing: -0.025em; }
-.section-intro { max-width: 560px; margin-top: 4px; color: var(--muted); }
+.section-intro { max-width: 640px; margin-top: 4px; color: var(--muted); }
 
 /* ===== About ===== */
 .about-intro { margin-top: calc(-1 * clamp(36px, 5vw, 56px) + 16px); margin-bottom: clamp(32px, 4vw, 44px); color: var(--muted); }
