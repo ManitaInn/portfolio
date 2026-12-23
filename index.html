@@ -4,163 +4,145 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Manita Inn — Portfolio</title>
-  <meta name="description" content="Portfolio of Manita Inn, a full-stack developer exploring AI and data science. Dual-degree student in IT Management and Computer Science.">
+  <meta name="description" content="Portfolio of Manita Inn, who builds AI-powered products from the model to the interface. Dual-degree student in IT Management and Computer Science.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container">
 
-    <header class="site-header">
+  <header class="site-header">
+    <div class="container header-inner">
       <a href="#top" class="logo">Manita Inn</a>
       <nav aria-label="Main" class="nav">
         <a href="#about">About</a>
         <a href="#projects">Work</a>
         <a href="#contact">Contact</a>
       </nav>
-    </header>
+    </div>
+  </header>
+
+  <main class="container">
 
     <!-- HERO -->
     <section id="top" class="hero">
-      <div class="hero-text">
-        <h1>Full-stack developer exploring <span class="accent">AI and data science</span>.</h1>
-        <p class="lead">I'm Manita Inn, a dual-degree student in Information Technology Management and Computer Science at the American University of Phnom Penh and Fort Hays State University.</p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn">View my work</a>
-          <a href="resume.pdf" class="link-accent">Résumé ↗</a>
-        </div>
-      </div>
-      <div class="hero-photo">
-        <!-- Replace with: <img src="images/me.jpg" alt="Photo of Manita Inn"> -->
-        <div class="photo-placeholder" role="img" aria-label="Photo placeholder">
-          <svg aria-hidden="true" width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
-          <span>[Your photo]</span>
-        </div>
+      <!-- To add a photo: <img class="avatar" src="images/me.jpg" alt="Photo of Manita Inn"> -->
+      <p class="eyebrow">Full-Stack Web Developer · Data Science &amp; AI/ML</p>
+      <h1>I build <span class="accent">AI-powered products</span>, from the model to the interface.</h1>
+      <p class="lead">Dual-degree student in Computer Science and IT Management at the American University of Phnom Penh and Fort Hays State University.</p>
+      <div class="actions">
+        <a href="#projects" class="btn">View my work</a>
+        <a href="resume.pdf" class="btn btn-ghost">Résumé ↗</a>
       </div>
     </section>
 
     <!-- ABOUT -->
-    <section id="about" class="section about">
-      <div class="row">
-        <h2 class="label">About</h2>
-        <div class="row-body">
-          <p class="about-lead">I like building things that create meaningful impact. I'm especially interested in bringing technology and business together — solving real-world problems and turning ideas into practical solutions, from full-stack apps to AI and data-driven tools.</p>
-          <p class="about-sub">[A second line on what you're working on now or what kinds of projects excite you next.]</p>
-        </div>
+    <section id="about" class="section">
+      <div class="section-head">
+        <p class="eyebrow">About</p>
+        <h2>Where technology meets <span class="accent">business</span></h2>
       </div>
+      <p class="about-intro">I build real products, not tutorial projects.</p>
 
-      <div class="row">
-        <h3 class="label muted">Skills</h3>
-        <!-- To use a logo, replace the letters in .skill-icon with <img src="images/python.svg" alt=""> -->
-        <div class="skills-grid" id="skills">
-          <div class="skill"><div class="skill-icon">Py</div><span>Python</span></div>
-          <div class="skill"><div class="skill-icon">JS</div><span>JavaScript</span></div>
-          <div class="skill"><div class="skill-icon">Re</div><span>React</span></div>
-          <div class="skill"><div class="skill-icon">Pd</div><span>Pandas</span></div>
-          <div class="skill"><div class="skill-icon">Np</div><span>NumPy</span></div>
-          <div class="skill"><div class="skill-icon">Sk</div><span>scikit-learn</span></div>
-          <div class="skill"><div class="skill-icon">Mp</div><span>Matplotlib</span></div>
-        </div>
+      <div class="pillars">
+        <article class="pillar">
+          <p class="pillar-label">Full-stack web</p>
+          <h3>Fast, clean web apps, from database to UI.</h3>
+          <ul class="chips">
+            <li>JavaScript</li><li>TypeScript</li><li>React</li><li>React Native</li><li>Tailwind CSS</li><li>FastAPI</li><li>PostgreSQL</li><li>Supabase</li><li>Git</li><li>Vercel</li><li>Render</li><li>Figma</li>
+          </ul>
+        </article>
+        <article class="pillar">
+          <p class="pillar-label">AI &amp; data</p>
+          <h3>Models people can trust, and LLMs that ship.</h3>
+          <ul class="chips">
+            <li>Python</li><li>SQL</li><li>XGBoost</li><li>scikit-learn</li><li>SHAP</li><li>PyTorch</li><li>pandas</li><li>NumPy</li><li>LLM APIs</li>
+          </ul>
+        </article>
       </div>
     </section>
 
     <!-- PROJECTS -->
     <section id="projects" class="section">
-      <div class="projects-head">
-        <h2 class="label">Selected work</h2>
-      </div>
-
-      <!-- Featured project: your best one, team or personal -->
-      <article class="project featured">
-        <div class="project-shot">[screenshot]</div>
-        <div class="project-body">
-          <span class="eyebrow">★ Featured</span>
-          <span class="badge">[Team project · 4 people]</span>
-          <h3>[Your Best Project]</h3>
-          <p>[What it is, the problem it solves, what you built, and the result — users, a prize, something measurable.]</p>
-          <div class="stack">[Tech used, e.g. React · Python]</div>
-          <div class="project-links"><a href="#">Live demo ↗</a><a href="#">Source ↗</a></div>
+      <div class="head-row">
+        <div class="section-head">
+          <p class="eyebrow">Projects</p>
+          <h2>Things I've built</h2>
         </div>
-      </article>
-
-      <!-- More projects: horizontal scroll row -->
-      <div class="more-head">
-        <h3 class="more-title">More projects</h3>
-        <div class="row-controls">
-          <div class="filters" role="group" aria-label="Filter projects">
-            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
-            <button type="button" class="filter" data-filter="team" aria-pressed="false">Team</button>
-            <button type="button" class="filter" data-filter="personal" aria-pressed="false">Personal</button>
-          </div>
-          <div class="arrows">
-            <button type="button" class="arrow" data-dir="-1" aria-label="Scroll projects left">‹</button>
-            <button type="button" class="arrow" data-dir="1" aria-label="Scroll projects right">›</button>
-          </div>
+        <!-- Arrows appear automatically once there are more projects than fit on screen -->
+        <div class="arrows" hidden>
+          <button type="button" class="arrow" data-dir="-1" aria-label="Previous projects">←</button>
+          <button type="button" class="arrow" data-dir="1" aria-label="Next projects">→</button>
         </div>
       </div>
 
-      <div class="project-row" id="project-row" tabindex="0" aria-label="More projects">
-        <article class="card" data-type="team">
-          <div class="project-shot">[screenshot]</div>
+      <!-- Every project uses the same card. To add one, copy an <article> block.
+           2 projects fit side by side; with 3 or more the row scrolls sideways. -->
+      <div class="projects" id="projects-row" tabindex="0" aria-label="Projects">
+        <article class="project">
+          <!-- To add a screenshot, replace the span with: <img src="images/finext.png" alt="Finext dashboard"> -->
+          <div class="shot"><span class="shot-label">Finext</span></div>
           <div class="project-body">
-            <span class="badge">Team project · [4 people]</span>
-            <h4>[Team Project One]</h4>
-            <p>[The problem, what your team built, and the part you owned.]</p>
-            <div class="stack">[Tech used, e.g. React · Python]</div>
-            <div class="project-links"><a href="#">Demo ↗</a><a href="#">Source ↗</a></div>
+            <p class="eyebrow"><span class="accent">★ Featured</span> · Co-founder</p>
+            <div>
+              <h3>Finext</h3>
+              <p class="project-sub">Financial health platform for SMEs</p>
+            </div>
+            <dl class="stats">
+              <div><dt>Top 12</dt><dd>of 162 teams</dd></div>
+              <div><dt>0.93</dt><dd>ROC-AUC</dd></div>
+              <div><dt>91.5%</dt><dd>Recall</dd></div>
+            </dl>
+            <ul class="chips"><li>React</li><li>FastAPI</li><li>XGBoost</li><li>PostgreSQL</li></ul>
+            <!-- Add links when ready: <div class="project-links"><a href="URL">Live demo ↗</a><a href="URL">Source ↗</a></div> -->
           </div>
         </article>
 
-        <article class="card" data-type="personal">
-          <div class="project-shot">[screenshot]</div>
+        <article class="project">
+          <!-- To add a screenshot, replace the span with: <img src="images/tourplan.png" alt="TourPlan trip planner"> -->
+          <div class="shot"><span class="shot-label">TourPlan</span></div>
           <div class="project-body">
-            <span class="badge">Personal project</span>
-            <h4>[Personal Project One]</h4>
-            <p>[Why you built it, what it does, and what you learned.]</p>
-            <div class="stack">[Tech used, e.g. React · Python]</div>
-            <div class="project-links"><a href="#">Demo ↗</a><a href="#">Source ↗</a></div>
-          </div>
-        </article>
-
-        <article class="card" data-type="team">
-          <div class="project-shot">[screenshot]</div>
-          <div class="project-body">
-            <span class="badge">Team project · [Hackathon]</span>
-            <h4>[Team Project Two]</h4>
-            <p>[The idea, your role on the team, and the outcome.]</p>
-            <div class="stack">[Tech used, e.g. React · Python]</div>
-            <div class="project-links"><a href="#">Demo ↗</a><a href="#">Source ↗</a></div>
-          </div>
-        </article>
-
-        <article class="card" data-type="personal">
-          <div class="project-shot">[screenshot]</div>
-          <div class="project-body">
-            <span class="badge">Personal project</span>
-            <h4>[Personal Project Two]</h4>
-            <p>[A tool or app you made for yourself or friends — and who uses it.]</p>
-            <div class="stack">[Tech used, e.g. React · Python]</div>
-            <div class="project-links"><a href="#">Demo ↗</a><a href="#">Source ↗</a></div>
+            <p class="eyebrow">Co-founder · Tech Lead</p>
+            <div>
+              <h3>TourPlan</h3>
+              <p class="project-sub">AI trip planner for local discovery</p>
+            </div>
+            <dl class="stats">
+              <div><dt>130+</dt><dd>Local businesses</dd></div>
+              <div><dt>3</dt><dd>LLM providers</dd></div>
+              <div><dt>MVP</dt><dd>AIVA 2026</dd></div>
+            </dl>
+            <ul class="chips"><li>React</li><li>Express</li><li>Supabase</li><li>LLM APIs</li></ul>
+            <!-- Add links when ready: <div class="project-links"><a href="URL">Live demo ↗</a><a href="URL">Source ↗</a></div> -->
           </div>
         </article>
       </div>
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" class="section contact">
-      <h2 class="label">Contact</h2>
-      <p class="contact-title">Have a project or role in mind? Let's talk.</p>
-      <a href="mailto:manitainn.0522@gmail.com" class="contact-email">manitainn.0522@gmail.com</a>
-      <div class="socials">
-        <a href="https://github.com/ManitaInn">GitHub</a>
-        <a href="https://www.linkedin.com/in/manita-inn">LinkedIn</a>
+    <section id="contact" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's work together</h2>
+        <p class="section-intro">Have a project, idea or role in mind? Email is the fastest way to reach me.</p>
       </div>
-      <footer class="footer">© <span id="year">2026</span> Manita Inn</footer>
+      <div class="actions">
+        <a href="mailto:manitainn.0522@gmail.com" class="btn">manitainn.0522@gmail.com</a>
+        <a href="https://github.com/ManitaInn" class="btn btn-ghost">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/manita-inn" class="btn btn-ghost">LinkedIn ↗</a>
+      </div>
     </section>
 
-  </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Manita Inn</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>

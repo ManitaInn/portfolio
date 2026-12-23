@@ -18,22 +18,21 @@ python3 -m http.server
 
 ```
 index.html    page content
-styles.css    all styling (colors live in :root at the top)
-script.js     skills fade-in + project filter
-images/       your photo, project screenshots, skill logos
+styles.css    all styling (colors, font sizes and spacing live in :root at the top)
+script.js     footer year
+images/       your photo and project screenshots
 resume.pdf    add your résumé here
 ```
 
 ## Customising
 
-- **Text:** replace everything in `[brackets]` in `index.html`.
-- **Photo:** add `images/me.jpg`, then swap the `.photo-placeholder` div for
-  `<img src="images/me.jpg" alt="Photo of Your Name">`.
-- **Project screenshots:** put `<img src="images/project-1.png" alt="">` inside each `.project-shot`.
-- **Team vs personal:** set `data-type="team"` or `data-type="personal"` on each `<article class="project">`.
-- **Skill logos:** replace the letters in a `.skill-icon` with `<img src="images/python.svg" alt="">`.
-  Download official logos from each project's own site and follow their brand guidelines.
+- **Photo:** add `images/me.jpg`, then uncomment the `<img class="avatar">` line at the top of the hero.
+- **Project screenshots:** in each `.shot`, replace the `<span class="shot-label">` with
+  `<img src="images/finext.png" alt="…">`.
+- **Project links:** uncomment the `project-links` line under each project and fill in the URLs.
+- **Skills:** edit the two `.chips` lists in the About panel.
 - **Accent colour:** change `--accent` in `styles.css`.
+- **Font sizes:** change the `--fs-*` values in `styles.css`; every size on the site uses them.
 
 ## Deploy to GitHub Pages
 
